@@ -1,0 +1,51 @@
+{
+  "baseline_table_count": 1,
+  "candidate_table_count": 1,
+  "data_rows_inspected": 0,
+  "findings": [
+    {
+      "code": "unique_index_added",
+      "member": "item_sku",
+      "object": "item",
+      "severity": "high-impact-candidate"
+    },
+    {
+      "code": "column_removed",
+      "member": "legacy",
+      "object": "item",
+      "severity": "high-impact-candidate"
+    },
+    {
+      "code": "column_affinity_changed",
+      "member": "qty",
+      "object": "item",
+      "severity": "high-impact-candidate"
+    },
+    {
+      "code": "required_column_added_without_default",
+      "member": "region",
+      "object": "item",
+      "severity": "high-impact-candidate"
+    },
+    {
+      "code": "column_became_not_null",
+      "member": "sku",
+      "object": "item",
+      "severity": "high-impact-candidate"
+    },
+    {
+      "code": "table_definition_text_changed",
+      "object": "item",
+      "severity": "review"
+    },
+    {
+      "code": "view_definition_changed",
+      "object": "item_list",
+      "severity": "review"
+    }
+  ],
+  "high_impact_candidates": 5,
+  "migration_safety_proven": false,
+  "review_findings": 2,
+  "scope": "sqlite-schema-metadata-only"
+}

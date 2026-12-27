@@ -1,0 +1,7 @@
+258df5b200c7009aeb18ae86f809832e213013f6d88eb83da806080897d9bcc1  ./.claude/skills/sql-schema-impact/SKILL.md
+defff4991f297f1373a3b7d42c16696072f8b84da57896419e044702c279c576  ./.claude/skills/sql-schema-impact/scripts/compare.py
+6eaf7afee226ff7de22403208835c71d1799de308ad048f31b4b7bacfc6f63ee  ./README.md
+827162e2c8d02158c670e3c037de7e93efec79ba7bd11942bb3e835947b24640  ./evidence/sample_report.json
+926caeef43820263a6f1662563b251d5b0440aaa71e919c1078483cf2ff08511  ./evidence/tests.log
+037f5b8109e867e0a63ded36b3046f9805cdc192779c3414886a83914629d89f  ./examples/create_fixtures.py
+d8481b0499cae85e3622d5003def2d0314b7f845b8a86f4dde42adcce5c14e91  ./tests/test_compare.py

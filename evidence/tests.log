@@ -1,0 +1,32 @@
+test_affinity (test_compare.TestCLI.test_affinity) ... ok
+test_column_removed (test_compare.TestCLI.test_column_removed) ... ok
+test_declaration (test_compare.TestCLI.test_declaration) ... ok
+test_default_present (test_compare.TestCLI.test_default_present) ... ok
+test_foreign_key (test_compare.TestCLI.test_foreign_key) ... ok
+test_frontmatter (test_compare.TestCLI.test_frontmatter) ... ok
+test_identical (test_compare.TestCLI.test_identical) ... ok
+test_index_changed (test_compare.TestCLI.test_index_changed) ... ok
+test_invalid_sql_text (test_compare.TestCLI.test_invalid_sql_text) ... ok
+test_no_default_sql_in_report (test_compare.TestCLI.test_no_default_sql_in_report) ... ok
+test_no_overwrite (test_compare.TestCLI.test_no_overwrite) ... ok
+test_not_null (test_compare.TestCLI.test_not_null) ... ok
+test_null_default (test_compare.TestCLI.test_null_default) ... ok
+test_output_new (test_compare.TestCLI.test_output_new) ... ok
+test_primary_key (test_compare.TestCLI.test_primary_key) ... ok
+test_quoted_identifier (test_compare.TestCLI.test_quoted_identifier) ... ok
+test_required_add (test_compare.TestCLI.test_required_add) ... ok
+test_row_content_not_reported (test_compare.TestCLI.test_row_content_not_reported) ... ok
+test_sidecar (test_compare.TestCLI.test_sidecar) ... ok
+test_strict (test_compare.TestCLI.test_strict) ... ok
+test_symlink (test_compare.TestCLI.test_symlink) ... ok
+test_table_added (test_compare.TestCLI.test_table_added) ... ok
+test_table_removed (test_compare.TestCLI.test_table_removed) ... ok
+test_trigger_removed (test_compare.TestCLI.test_trigger_removed) ... ok
+test_unique_index (test_compare.TestCLI.test_unique_index) ... ok
+test_view_change (test_compare.TestCLI.test_view_change) ... ok
+test_virtual_reject (test_compare.TestCLI.test_virtual_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 2.703s
+
+OK
